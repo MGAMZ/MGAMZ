@@ -17,3 +17,7 @@ Email: 312065559@qq.com
 6. [Interpretable Auto Window Setting for Deep-Learning-Based CT Analysis](https://www.sciencedirect.com/science/article/pii/S0010482525013460)
 7. [Enhanced optic-flow extrapolation for Doppler radar nowcasting with Dynamic Weight Attention](https://www.sciencedirect.com/science/article/pii/S0957417424030355?via%3Dihub)
 8. [Spatial-Aware Self-Supervision for Medical 3D Imaging with Multi-Granularity Observable Tasks](https://arxiv.org/abs/2509.05967)
+
+## Favorites
+
+[Arcane](https://wiki.skland.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1675&header=0) for sure!
