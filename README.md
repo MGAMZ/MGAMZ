@@ -26,4 +26,4 @@ Some repositories are hosted on Gitee. Please visit my [Gitee profile](https://g
 
 ## Favorites
 
-[Arcane](https://wiki.skland.com/endfield/detail?mainTypeId=1&subTypeId=1&gameEntryId=1675&header=0) for sure!
+[Welcome to Arcane's website](http://endfield-arcane.cn/), a passion project for her, probably spent way too much time on it.
