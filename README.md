@@ -10,7 +10,7 @@ Some repositories are hosted on Gitee. Please visit my [Gitee profile](https://g
 
 ## Related Works
 
-1. [Linshu: An integrated end-cloud collaborative platform for invasive Brain-Computer Interface data analysis and sharing](https://chinaxiv.org/businessFile/202609/202609.00444v1/202609.00444v1.pdf)
+1. [Linxi: An integrated end-cloud collaborative platform for invasive Brain-Computer Interface data analysis and sharing](https://chinaxiv.org/businessFile/202609/202609.00444v1/202609.00444v1.pdf)
 2. [ITKIT: Feasible CT Image Analysis based on SimpleITK and MMEngine](https://arxiv.org/abs/2603.14255)
 3. [Interpretable Auto Window Setting for Deep-Learning-Based CT Analysis](https://www.sciencedirect.com/science/article/pii/S0010482525013460)
 4. [Enhanced optic-flow extrapolation for Doppler radar nowcasting with Dynamic Weight Attention](https://www.sciencedirect.com/science/article/pii/S0957417424030355?via%3Dihub)
